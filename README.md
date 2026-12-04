@@ -4,8 +4,7 @@ Sitio web para un centro de estética facial y corporal de Córdoba: presenta lo
 
 **Demo:** https://mlrestetica.vercel.app/
 
-![Captura del inicio](public/captura-inicio.png)
-<!-- Sacá una captura del sitio, guardala en public/ y actualizá la ruta de arriba. -->
+![Inicio del sitio](public/captura-inicio.png)
 
 ## Qué incluye
 
