@@ -2,7 +2,7 @@
 
 Sitio web para un centro de estética facial y corporal de Córdoba: presenta los tratamientos, la profesional a cargo y un formulario de contacto que deriva las consultas por mail. Proyecto hecho para un cliente real.
 
-**Demo:** [completar con la URL del sitio publicado]
+**Demo:** https://mlrestetica.vercel.app/
 
 ![Captura del inicio](public/captura-inicio.png)
 <!-- Sacá una captura del sitio, guardala en public/ y actualizá la ruta de arriba. -->
